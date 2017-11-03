@@ -1,7 +1,7 @@
 # Welcome to flōt!
 What is flōt? It is a floating robotic platform specially designed for human interaction in indoor environment!
 
-It is currently under development by Group 34 from University of Waterloo Mechatronics Engineering Class of 2018.
+It is currently under development by Group 34 from University of Waterloo Mechatronics Engineering Class of 2018, for the Final Year Design Project.
 
 ***
 
