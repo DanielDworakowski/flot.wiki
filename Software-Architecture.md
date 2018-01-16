@@ -17,4 +17,10 @@ The prototype platform is based on the Raspberry Pi Zero W
 # Host
 The host platform will be handling higher-level controls, such as with neural networks.
 * Programming Language: Python 3
-* Essential Libraries: Rospy, PyTorch, OpenCV
+* Essential Libraries: PyTorch, OpenCV, Pyro4
+
+The host also has a separate stack for interfacing with ROS
+* Programming Language: Python 2
+* Essential Libraries: Rospy, Pyro4
+
+Communication between the two stacks are performed through Pyro4
