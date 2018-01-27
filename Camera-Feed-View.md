@@ -30,4 +30,9 @@ rosrun web_video_server web_video_server
 ```
 Then viewing the video on a browser: `http://localhost:8080/stream?topic=/PI_CAM/image_raw&type=ros_compressed`
 
-See `http://wiki.ros.org/web_video_server` for more information on how to use web_video_server
+See `http://wiki.ros.org/web_video_server` for more information on how to use web_video_server.
+
+To install this package, run:
+```Bash
+sudo apt-get install ros-kinetic-web-video-server
+```
