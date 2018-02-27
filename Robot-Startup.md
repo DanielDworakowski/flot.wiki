@@ -4,9 +4,9 @@
     ``` Bash
     ssh pi@10.0.1.139 #password flotflot
     ```
-2. Start roscore
+2. Start roscore on RPi
     ``` Bash
-    roscore
+    rosmaster --core
     ```
 
 3. Make sure ROS network is set up on client
