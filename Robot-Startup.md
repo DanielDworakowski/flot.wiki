@@ -20,6 +20,7 @@
     ```
 4. Run image_pub.py and blimp_cmd_pub.py on the Client    
     ``` Bash
+    source ~/flot/workspace/client_ws/devel/setup.bash
     rosrun base_station image_pub.py
     rosrun base_station blimp_cmd_pub.py
     ```
@@ -28,6 +29,7 @@
     
     ``` Bash
     # Make sure that image_stream.sh is pointing to the correct client IP before running this
+    source ~/flot/rasp/blimp_ws/devel/setup.bash
     roslaunch blimp_control blimp.launch
     ```
 
