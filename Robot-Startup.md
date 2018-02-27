@@ -1,3 +1,5 @@
+# Setting up the ROS network 
+
 1. SSH to RPi (run on client)
     ``` Bash
     ssh pi@10.0.1.139 #password flotflot
@@ -16,15 +18,20 @@
     export ROS_MASTER_URI=http://10.0.1.139:11311 # Pi's IP
     # source the ~/.bashrc or open a new terminal to update the environment variables
     ```
-4. Run image_pub.py on the Client    
+4. Run image_pub.py and blimp_cmd_pub.py on the Client    
     ``` Bash
     rosrun base_station image_pub.py
+    rosrun base_station blimp_cmd_pub.py
     ```
 
 5. Launch blimp launch file on the RPi
-    - Make sure that image_stream.sh is pointing to the correct client IP
     
     ``` Bash
+    # Make sure that image_stream.sh is pointing to the correct client IP before running this
     roslaunch blimp_control blimp.launch
     ```
+
+# Running the neural network inference on the Client
+
+
 
