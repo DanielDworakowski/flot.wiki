@@ -14,12 +14,17 @@
     source /opt/ros/kinetic/setup.bash
     export ROS_IP=10.0.1.49 # your host IP
     export ROS_MASTER_URI=http://10.0.1.139:11311 # Pi's IP
+    # source the ~/.bashrc or open a new terminal to update the environment variables
+    ```
+4. Run image_pub.py on the Client    
+    ``` Bash
+    rosrun base_station image_pub.py
     ```
 
-4. Launch datacollection launch file
+5. Launch blimp launch file on the RPi
     - Make sure that image_stream.sh is pointing to the correct client IP
     
     ``` Bash
-    roslaunch blimp_control datacollect.launch
+    roslaunch blimp_control blimp.launch
     ```
 
