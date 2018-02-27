@@ -33,5 +33,11 @@
 
 # Running the neural network inference on the Client
 
+1. Running the runAgent.py on the Client
+
+    ``` Bash
+    python3 runAgent.py --config RobotConfig --agent RobotAgent
+    ```
+
 
 
