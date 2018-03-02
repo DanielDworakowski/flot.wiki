@@ -28,7 +28,7 @@
 5. Launch blimp launch file on the RPi
     
     ``` Bash
-    # Make sure that image_stream.sh is pointing to the correct client IP before running this
+    # Make sure that camera_stream.sh is pointing to the correct client IP before running this
     source ~/flot/rasp/blimp_ws/devel/setup.bash
     roslaunch blimp_control blimp.launch
     ```
