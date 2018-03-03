@@ -31,6 +31,11 @@
     rosrun base_station blimp_cmd_pub.py
     ```
 5. Turn on propeller, and run the propeller node
+    ``` Bash
+    source ~/flot/rasp/blimp_ws/devel/setup.bash
+
+    rosrun blimp_control propeller_node.py
+    ```
 
 6. Launch blimp launch file on the RPi
     
