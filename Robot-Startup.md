@@ -3,7 +3,7 @@
 0. preparation, change the following files to change IP and file paths:
    ``` Bash
    flot/rasp/blimp_ws/src/blimp_control/src/camerastream.sh (On Pi)
-   flot/workspace/configs/RobotConfig.py (ON client)
+   flot/workspace/configs/RobotConfig.py (On client)
    ```
 
 1. SSH to RPi (run on client)
@@ -32,15 +32,15 @@
     source ~/flot/workspace/client_ws/devel/setup.bash
 
     # Do not run image_pub.py if running live agent
-    rosrun base_station image_pub.py
+    rosrun base_station image_pub.py 
 
     rosrun base_station blimp_cmd_pub.py
     ```
-5. Turn on propeller, and run the propeller node
+5. Turn on propeller, and run the propeller node (Not necessary)
     ``` Bash
     source ~/flot/rasp/blimp_ws/devel/setup.bash
 
-    rosrun blimp_control propeller_node.py
+    rosrun blimp_control propeller_node.py 
     ```
 
 6. Launch blimp launch file on the RPi
