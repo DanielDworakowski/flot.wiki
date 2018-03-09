@@ -2,7 +2,7 @@
 
 0. preparation, change the following files to change IP and file paths:
    ``` Bash
-   flot/rasp/blimp_ws/src/blimp_control/src/camerastream.sh (On Pi)
+   flot/rasp/blimp_ws/src/blimp_control/src/camera_stream.sh (On Pi)
    flot/workspace/configs/RobotConfig.py (On client)
    ```
 
