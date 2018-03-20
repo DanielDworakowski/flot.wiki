@@ -27,23 +27,7 @@
 
     # source the ~/.bashrc or open a new terminal to update the environment variables
     ```
-4. Run image_pub.py and blimp_cmd_pub.py on the Client    
-    ``` Bash
-    source ~/flot/workspace/client_ws/devel/setup.bash
-
-    # Do not run image_pub.py if running live agent
-    rosrun base_station image_pub.py 
-
-    rosrun base_station blimp_cmd_pub.py
-    ```
-5. Turn on propeller, and run the propeller node (Not necessary)
-    ``` Bash
-    source ~/flot/rasp/blimp_ws/devel/setup.bash
-
-    rosrun blimp_control propeller_node.py 
-    ```
-
-6. Launch blimp launch file on the RPi
+4. Launch blimp launch file on the RPi
     
     ``` Bash
     # Make sure that camera_stream.sh is pointing to the correct client IP before running this
@@ -60,7 +44,8 @@
     # RobotObservation is currently configured to grab directly from image stream
     # Do not run image_pub.py if you are running this, as it will conflict
     # Future work can explore streaming simultaneously to different ports to avoid this issue
-    python3 runAgent.py --config RobotConfig --agent RobotAgent
+    # Make sure python 2 is running
+    python runAgent.py --config RobotConfig --agent RobotAgent
     ```
 
 
