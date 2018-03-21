@@ -17,6 +17,9 @@
 
 4. Run the flask-ask application that will handle the intent requests and perform actions from them
    ```Bash
+   # Assuming default python is 2.7; else use server36.py
    python ~/flot/workspace/Flask-Ask/server.py
    ```
-5. Test out skill through the online Test feature, or with a Alexa-enabled device linked to the developer account.
+5. Run `python runAgent.py --sendImages`; use the `--sendImages` flag to do HTTP POST requests to local Flask server for image streaming
+
+6. Test out skill through the online Test feature, or with a Alexa-enabled device linked to the developer account.
